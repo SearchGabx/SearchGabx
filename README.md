@@ -31,20 +31,6 @@ Estudiante de Ingeniería de Sistemas (4.º semestre, CUC) orientado al desarrol
 - 🗳️ **Liderazgo:** candidato a representante estudiantil ante el Comité Curricular de Ingeniería de Sistemas, con propuestas como *Hack+CUC* (hackatón) y *Ctrl+CUC* (repositorio colaborativo con PRs)
 - ⚡ **Dato curioso:** mi lema de campaña fue *"Compilemos el cambio."*
 
----
-
-## 🚀 Proyectos destacados
-
-| Proyecto | Qué hace | Stack |
-|---|---|---|
-| **Bienestrack** *(repo privado)* | Plataforma web para Bienestar Estudiantil de la CUC. Primer módulo: horarios laborales y de atención en crisis del equipo de psicología, con roles (administrador y funcionarios), sesiones seguras y reporte de novedades. | Next.js 15 · React 19 · TypeScript · Prisma · PostgreSQL (Neon) · Vercel |
-| [**QROA**](https://github.com/SearchGabx/QROA) | Control de asistencia con códigos QR: cada estudiante tiene su QR, el administrador escanea entrada y salida desde el celular, ve un resumen en vivo y exporta a Excel. | Next.js · NextAuth · Prisma · PostgreSQL · ExcelJS |
-| **Horarios de Psicología** | Calendario interactivo de turnos de crisis con alertas cuando un cambio deja a alguien por debajo de su mínimo semanal de horas. | HTML · CSS · JavaScript · Supabase · Netlify |
-| **BECATRACK** *(proyecto en equipo)* | Plataforma SaaS full stack para gestionar el programa de becas de la CUC: seguimiento de becarios, aprobación de horas de labor social, asistencia con QR firmados, control de acceso por roles (RBAC) y documentación técnica en APA. Materia: Buenas Prácticas de Desarrollo de Software. | Next.js 15 · React 19 · PostgreSQL 16 · AWS (EC2, RDS) · Nginx · PM2 · GitHub Actions |
-| **Simulación de la ecuación del calor** | Modelo 2D por diferencias finitas para comparar la disipación de calor de un chip en aire y en refrigeración líquida. | Python · NumPy · Matplotlib |
-| **Análisis de algoritmos** | Análisis de complejidad y solución de ejercicios tipo selección de comité IEEE con filtros y ordenamiento. | Python |
-
----
 
 ## 🛠️ Tecnologías y herramientas
 
